@@ -2,7 +2,7 @@
 
 **An interactive DNA sequence calculator that applies standard nucleotide base-pairing rules to generate complementary and reverse-complement DNA strands.**
 
-[**🌐 View the Live Demo**](https://etceo.github.io/.hLxpR/)
+[**🌐 View the Live Demo**](https://etceo.github.io/helix-pair-dna-complement/)
 
 ---
 
@@ -353,7 +353,7 @@ Ensure all titles follow a consistent font.
 
 The easiest way to experience Helix Pair is through the deployed web application:
 
-**[🌐 Launch Helix Pair: DNA Complement Calculator](https://etceo.github.io/.hLxpR/)**
+**[🌐 Launch Helix Pair: DNA Complement Calculator](https://etceo.github.io/helix-pair-dna-complement/)**
 
 Enter a DNA sequence containing A, T, C, and G to generate its complementary and reverse-complement representations.
 
@@ -402,7 +402,7 @@ It is not represented as an entirely human-authored web codebase or as a product
 Independent Developer | Data Science Graduate | AI-Assisted Development Enthusiast
 
 - **Email:** [ethan.lopez.ernesto@gmail.com](mailto:ethan.lopez.ernesto@gmail.com)
-- **Live Application:** [Helix Pair: DNA Complement Calculator](https://etceo.github.io/.hLxpR/)
+- **Live Application:** [Helix Pair: DNA Complement Calculator](https://etceo.github.io/helix-pair-dna-complement/)
 - **Broader Initiative:** Ethan LLM Works
 
 ---
